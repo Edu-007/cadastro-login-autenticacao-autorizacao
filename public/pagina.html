@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/pagina.css">
+    <link rel="shortcut icon" href="./img/logo_postatudo_recortada.png" type="image/png">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="conteiner">
+        <div class="logo">
+            <img src="./img/logo_postatudo_recortada.png" alt="">
+            <h1>Posta<span>Tudo</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Categoris</a></li>
+            </ul>
+        </nav>
+        <div class="menu-btn">
+            <span id="usuarioLogado"></span>
+            <button type="button" id="sairLogout">sair</button>
+        </div>
+    </header>
+
+
+    <!-- Área do administrador -->
+    <div id="areaAdmin" style="display: none;">
+        <h2>Painel do Administrador</h2>
+        <button>Gerenciar produtos</button>
+    </div>
+
+    <!-- Área do cliente -->
+    <div id="areaCliente" style="display: none;">
+        <h2>Área do cliente</h2>
+        <button>Meus anúncios</button>
+    </div>
+
+    <h1>logado</h1>
+    <script src="js/login_front.js"></script>
+    <script src="js/verificacao.js"></script>
+</body>
+
+</html>

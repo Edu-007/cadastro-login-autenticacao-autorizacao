@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* conteudo */
+
+.caixa {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.caixa img {
+    width: 600px;
+    box-shadow: 0px 0px 9px #000;
+    border-radius: 15px;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 0px 15px #000;
+    background-color: #fff;
+    border-radius: 20px;
+    margin: 80px;
+    padding: 50px;
+    gap: 10px;
+}
+
+.login input {
+    border: none;
+    outline: none;
+    margin-top: 5px;
+    border-radius: 10px;
+    padding: 12px;
+    width: 250px;
+    box-shadow: 0px 2px 8px #000;
+}
+
+.login input:focus {
+    box-shadow: 0px 2px 8px #f0ab2b;
+}
+
+.login button {
+    border: none;
+    cursor: pointer;
+    transition: all 0.5s;
+    box-shadow: 0px 2px 8px #000;
+    background-color: #f0ab2b;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+    padding: 10px 105px;
+}
+
+.login button:hover {
+    background-color: #ffb222;
+    transform: translateY(-2px);
+}
+
+/* animiçao */
+
+.login {
+    animation: caixa 1s ease;
+}
+
+@keyframes caixa {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.caixa img {
+    animation: caixa_1 1s ease;
+}
+
+@keyframes caixa_1 {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

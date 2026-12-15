@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="shortcut icon" href="./img/logo_postatudo_recortada.png" type="image/png">
+    <title>PostaTudo</title>
+</head>
+
+<body>
+    <header class="conteiner">
+        <div class="logo">
+            <img src="./img/logo_postatudo_recortada.png" alt="">
+            <h1>Posta<span>Tudo</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Categoris</a></li>
+            </ul>
+        </nav>
+        <div class="menu-btn">
+            <!-- <span id="usuarioLogado"></span> -->
+            <a href="cadastro.html" class="btn-1">Cadastro</a>
+            <a href="index.html" class=" btn-2">Login</a>
+        </div>
+    </header>
+
+    <div class="separacao">
+        <div class="caixa">
+            <div>
+                <img src="img/postetudo_lado_esquerdo.png" alt="">
+            </div>
+            <div class="login">
+                <div class="login-2">
+                    <i class="fa-solid fa-user-lock"></i>
+                    <h1>Login</h1>
+                </div>
+                <p>Faça login na sua conta</p>
+
+                <form id="formLogin">
+
+                    <label for="email">E-mail:</label><br>
+                    <input type="email" id="email" placeholder="Digite seu e-mail">
+                    <br><br>
+                    <label for="senha">Senha:</label><br>
+                    <input type="password" id="senha" placeholder="Digite sua senha"> <br>
+                    <button type="submit">Entrar</button>
+                    <p id="mensagem"></p>
+
+                </form>
+
+                <p>Não tem uma conta?</p>
+                <a href="cadastro.html">Cadastre-se</a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="final">
+        <div>
+            <h3>PostaTudo</h3>
+            <p>Mais que um site, uma comunidade</p>
+        </div>
+        <div>
+            <p>Termos de uso</p>
+            <p>Privacidade</p>
+        </div>
+    </div>
+
+    <script src="js/login_front.js"></script>
+</body>
+
+</html>
